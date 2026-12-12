@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERLINE — 9 landings, 18 cards, 6 river-things, 5 relics, 1 drowned bell</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a0f1e; }
+  #wrap { position: fixed; inset: 0; display: grid; place-items: center; }
+  #game { width: min(100vw, 177.78vh); aspect-ratio: 16 / 9; display: block; touch-action: none; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" aria-label="EMBERLINE, a roguelike deckbuilder: row Sella the lantern-ferrywoman across 9 landings, alternate Flame and Wave cards to build the Kindling Chain, burst Ember, and silence the Drowned Bell"></canvas>
+</div>
+<p id="status" role="status" aria-live="polite">EMBERLINE. Click a landing to begin. In a fight, click a card or press 1 to 9, click an enemy to target it, Space ends the turn.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
